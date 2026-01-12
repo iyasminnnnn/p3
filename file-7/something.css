@@ -7,6 +7,10 @@ ol{
 .smth{
     text-align: center;
 }
+ol li:hover{
+    background-color:white ;
+ color:black;
+}
 li{
     color: white;
     height: 50px;
@@ -17,117 +21,52 @@ li:first-child{
     background-color:black ;
     
 }
-li:first-child:hover{
-background-color:white ;
- color:black;
-}
 li:nth-child(2){
     background-color:silver;
-}
-li:nth-child(2):hover{
- background-color:white ;
- color:black;
 }
 li:nth-child(3){
 background-color: gray;
 }
-li:nth-child(3):hover{
-background-color:white ;
- color:black;
-}
 li:nth-child(4){
 background-color:rgb(96, 183, 231);
-}
-li:nth-child(4):hover{
-background-color:white ;
- color:black;
 }
 li:nth-child(5){
 background-color: maroon;
 }
-li:nth-child(5):hover{
-background-color:white ;
- color:black;
-}
-
 li:nth-child(6){
 background-color: red;
 }
-li:nth-child(6):hover{
-background-color:white ;
- color:black;
-}
 li:nth-child(7){
 background-color: purple;
-}
-li:nth-child(7):hover{
-background-color:white ;
- color:black;
 }
 li:nth-child(8){
 background-color:rgb(249, 61, 255);
 color:black;
 }
-li:nth-child(8):hover{
-background-color:white ;
- color:black;
-}
 li:nth-child(9){
 background-color: green;
-}
-li:nth-child(9):hover{
-background-color:white ;
- color:black;
 }
 li:nth-child(10){
 background-color: greenyellow;
 color:black;
 }
-li:nth-child(10):hover{
-background-color:white ;
- color:black;
-}
 li:nth-child(11){
 background-color: olive;
-}
-li:nth-child(11):hover{
-background-color:white ;
- color:black;
 }
 li:nth-child(12){
 background-color: yellow;
 color:black;
 }
-li:nth-child(12):hover{
-background-color:white ;
- color:black;
-}
 li:nth-child(13){
 background-color: navy;
-}
-li:nth-child(13):hover{
-background-color:white ;
- color:black;
 }
 li:nth-child(14){
 background-color: blue;
 }
-li:nth-child(14):hover{
-background-color:white ;
- color:black;
-}
 li:nth-child(15){
 background-color: teal;
-}
-li:nth-child(15):hover{
-background-color:white ;
- color:black;
 }
 li:nth-child(16){
 background-color: aqua;
 color:black;
-}
-li:nth-child(16):hover{
-background-color:white ;
- color:black;
 }
