@@ -1,0 +1,45 @@
+.htm{
+    scroll-behavior: smooth;
+}
+.headfoot{
+    height: 50px;
+    margin: -10px;
+    padding: 0;
+}
+li{
+    margin-right: 15px;
+    list-style-type: square;
+}
+.head{
+    background-color: lightblue;
+    height:50px;
+    margin-bottom: 10px;
+}
+.container{
+    margin: auto;
+}
+.box{
+    border:5px solid aquamarine;
+    background-color: lightpink;
+    width:320px;
+}
+.heading{
+    margin-left: 295px;
+    margin-bottom: 20px;
+}
+.paragraph{
+    background-color: aquamarine;
+    border:5px solid lightpink;
+    border-radius: 10px;
+    margin: 20px 290px;
+}
+.foot{
+    background-color: rgb(233, 166, 188);
+    margin-bottom: -10px;
+    margin-top: 10px;
+}
+.button{
+    margin: 13px 550px;
+    background-color: #bd9edd;
+   display: inline-block;
+}
