@@ -7,13 +7,18 @@
     padding: 0;
 }
 li{
-    margin-right: 15px;
     list-style-type: square;
+}
+.atag{
+text-decoration:none;
+color: #9750de;
+margin-right: 15px;
 }
 .head{
     background-color: lightblue;
     height:50px;
     margin-bottom: 10px;
+    
 }
 .container{
     margin: auto;
