@@ -1,0 +1,33 @@
+
+.boxes{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+    align-items: center;
+    margin:10px;
+     
+}
+.size{
+    height: 250px;
+    width:250px;
+}
+.h{
+    background-color:aquamarine;
+   box-sizing:content-box;
+  
+}
+.hm{
+    background-color: hotpink;
+
+}
+.hmm{
+    background-color: lightcoral;
+}
+.hmmm{
+    background-color: blueviolet;
+}
+.borders{
+     border: 5px solid grey;
+     border-radius: 10px;
+}
