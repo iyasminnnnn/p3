@@ -2,7 +2,9 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.family{
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 .serve{
     margin-top: -10px;
@@ -11,11 +13,11 @@
 .what{
     color:orange ;
     font-weight: 600;
-    font-size: 10px;
+    font-size: 13px;
 }
 .image{
-    width:450px;
-    height:450px;
+    width:500px;
+    height:510px;
 }
 .orange{
      background-color: orange;
@@ -27,7 +29,7 @@
 }
 .boxsize{
     width: 350px;
-    height: 120px;
+    height: 140px;
     padding:10px;
     font-size: 10px;
     color:azure;
@@ -37,7 +39,22 @@
     color:black;
     box-shadow: 5px 5px 100px rgb(225, 222, 222);
 }
-
+.imagetext{
+    display: flex;
+}
+.texts{
+display:flex;
+flex-direction: column;
+}
+.icon{
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+.lorem{
+   margin-top: -3px;
+    margin-bottom: 20px;
+}
 .align{
     display: flex;
     justify-content: center;
@@ -56,7 +73,9 @@
     width:78px ;
     height: 20px;
     border:1px solid rgb(184, 178, 178);
+    border-radius: 2px;
 }
 .linkborder{
     border:1px solid orange;
 }
+
