@@ -1,43 +1,52 @@
-.border{
-    border:1px solid gray;
-    width:500px;
-    height:700px;
-}
+
 .box-1{
     padding: 20px;
-}
-.hehe{
-display: flex;
-justify-content: center;
-   gap:20px;
 }
 .size{
     width:350px;
     height:260px;
 }
-.style{
-    list-style-type: none;
-}
 .box{
     background-color: rgb(235, 235, 235);
-    width:400px;
-    height:100px;
-}
-.imagecenter{
-    display: flex;
-    justify-content: center;
+    width:450px;
+    height:140px;
+    margin-bottom: 20px;
    
 }
 .name{
-    font-size: 30px;
+    font-size: 25px;
     font-weight: 600;
 }
 .lenovo{
     margin-top: -20px;
 }
 .price{
+    margin-top:-10px ;
   color: rgb(186, 47, 47);
+  font-weight: 400;
 }
-.family{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+.mbox{
+    display: flex;
+    
+}
+.link{
+    color: blueviolet;
+    text-decoration: none;
+    font-weight: 600;
+}
+.link:hover{
+    text-decoration: underline;
+}
+.nbox{
+    display: flex;
+    flex-direction:column;
+}
+.margin{
+     margin-left: 2px;
+}
+.link1{
+    color:black;
+    margin-top: 10px;
+    font-size: 12px;
+    font-style: italic;
 }
