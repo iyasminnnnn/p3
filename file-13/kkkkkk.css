@@ -3,9 +3,7 @@
     flex-direction: column;
     align-items: center;
 }
-.family{
-     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-}
+
 .serve{
     margin-top: -10px;
     font-weight: 500;
@@ -27,21 +25,11 @@
     background-color: rgb(90, 88, 88);
     box-shadow: 5px 5px 100px rgb(225, 222, 222);
 }
-.boxsize{
-    width: 350px;
-    height: 140px;
-    padding:10px;
-    font-size: 10px;
-    color:azure;
-   margin-bottom: 10px;
-}
 .white{
     color:black;
     box-shadow: 5px 5px 100px rgb(225, 222, 222);
 }
-.imagetext{
-    display: flex;
-}
+
 .texts{
 display:flex;
 flex-direction: column;
@@ -51,29 +39,29 @@ flex-direction: column;
     height: 50px;
     margin-right: 10px;
 }
+.boxsize{
+    width: 350px;
+    height: 140px;
+    padding:10px;
+    font-size: 10px;
+   color: azure;
+   margin-bottom: 10px;
+}
+.lorem-2{
+    color:rgb(154, 148, 148);
+}
 .lorem{
    margin-top: -3px;
     margin-bottom: 20px;
 }
-.align{
-    display: flex;
-    justify-content: center;
-    margin-top: 15px;
-    align-items: center;
-    gap:15px;
+.arc{
+    color: black;
 }
 .learn{
    font-size: 10px;
    text-decoration: none;
    color: orange;  
    font-weight: 900; 
-}
-.link{
-    background-color: white;
-    width:78px ;
-    height: 20px;
-    border:1px solid rgb(184, 178, 178);
-    border-radius: 2px;
 }
 .linkborder{
     border:1px solid orange;
