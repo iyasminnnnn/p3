@@ -1,0 +1,23 @@
+.container{
+    margin: 0;
+    padding: 0;
+    max-width: 90%;
+}
+.text{
+    font-family: "Poppins", sans-serif;
+}
+.flex-row{
+    display: flex;
+    flex-direction: row;
+}
+.flex-column{
+    display:flex;
+    flex-direction: column;
+}
+.margin-5{
+    margin-right: 5px;
+}
+.center{
+    display: flex;
+    align-items: center;
+}

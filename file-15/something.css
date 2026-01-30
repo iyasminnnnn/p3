@@ -1,0 +1,70 @@
+
+.container{
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+body{
+    background-color:rgb(241, 236, 236) ;
+}
+.bcolor{
+    color: orange;
+    font-size: 15px;
+    font-weight: 700;
+}
+.rcolor{
+    color:rgba(0, 0, 0, 0.8);
+    font-size: 50px;
+    font-weight: 400;
+    margin-top: -10px;
+}
+.image{
+    width: 352px;
+    height:260px
+}
+.box-1{
+    width: 320px;
+    height: 260px;
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+    border: 1px solid rgb(224, 213, 213);
+  
+}
+.head{
+    font-size: 24px;
+    font-weight: 400;
+    margin-top:-2px;
+}
+.par{
+    font-size: 16px;
+    color: rgb(153,153,153);
+    
+}
+.font{
+    font-size: 13px;
+    font-weight: 600;
+}
+.admin{
+    margin-right: 20px;
+    color: rgb(153,153,153);
+}
+.comment{
+    color: orange;
+}
+.fa-solid{
+    color:orange;
+}
+.fa-user{
+    margin-top: 15px;
+}
+.fa-comment{
+    margin-top: 15px;
+}
+.gap{
+    gap:20px;
+    display: flex;
+    justify-content: center;
+}
+.wrap{
+    flex-wrap: wrap;
+}
