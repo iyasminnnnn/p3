@@ -1,0 +1,10 @@
+.container{
+    margin: 0;
+    padding: 0;
+    max-width: 1140px;
+}
+.flex-around{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
