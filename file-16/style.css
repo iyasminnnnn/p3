@@ -18,12 +18,13 @@
 }
 .navigationbar{
     background-color: white;
-    width: 1280px;
+    width: 100%;
     height: 60px;
    display: flex;
    justify-content: space-around;
    align-items: center;
    position: fixed;
+   left: 0;
    top:0px;
   z-index: 1000;
 }
