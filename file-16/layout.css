@@ -1,0 +1,43 @@
+.container{
+    margin: 0;
+    padding: 0;
+    max-width: 1140px;
+}
+.font-1{
+    font-family: "Archivo Black", sans-serif;
+}
+.weight{
+    font-weight: 500;
+}
+.font-2{
+    font-family: "Commissioner", sans-serif;
+    font-weight: 200;
+}
+.white{
+    color:white;
+}
+.flex-column{
+    display: flex;
+    flex-direction: column;
+}
+.flex-center{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.margin-bot{
+    margin-bottom: 80px;
+}
+.margin-top{
+    margin-top: 20px;
+}
+.margin-top-1{
+    margin-top: 130px;
+}
+.font-3{
+    font-family: "Roboto", sans-serif;
+}
+.weight-1{
+    font-weight: 300;
+}
+
