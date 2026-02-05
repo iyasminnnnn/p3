@@ -1,0 +1,95 @@
+.box-1{
+    width: 240px;
+    height: 546px;
+}
+
+.imagebox-1{
+    background-image: url("https://preview.colorlib.com/theme/buildream/images/staff-1.avif");
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+}
+.imagebox-2{
+    background-image: url("https://preview.colorlib.com/theme/buildream/images/staff-2.avif");
+    background-size: cover;
+    height: 400px;
+
+    width: 100%;
+    background-position-x:-60px;
+}
+.imagebox-3{
+    background-image: url("https://preview.colorlib.com/theme/buildream/images/staff-3.avif");
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+     background-position-x:-60px;
+}
+.imagebox-4{
+    background-image: url("https://preview.colorlib.com/theme/buildream/images/staff-4.avif");
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+   background-position-x:-60px;
+}
+.name{
+    color:rgb(61, 66, 74);
+    font-size:20px;
+}
+.job{
+    color:rgb(153, 153, 153);
+    font-size: 14px;
+}
+.weight{
+   font-weight: 400;
+}
+.body{
+    font-family: "Poppins", sans-serif;
+    background-color: rgb(248, 246, 246);
+}
+.minibox{
+    background-color: white;
+}
+.fa-brands{
+    font-size: 20px;
+    color:white;
+}
+.icons{
+     width: 40px;
+    height: 40px;
+    background-color: rgb(61, 66, 74);
+    border-radius: 50%;
+    margin-bottom: 5px;
+    visibility: hidden;
+    opacity: 0;
+}
+.mt-40{
+    margin-top: 215px;
+    margin-left: 20px;
+}
+.icons:hover{
+    background-color: orange;
+    transition: .4s;
+}
+.box-1:hover{
+    .minibox {
+        background-color: orange;
+        transition:.6s;
+} 
+.icons{
+    visibility: visible;
+    opacity: 100;
+    transition: .2s;
+}
+}
+.team{
+    color:orange;
+    font-weight:600;
+    font-size: 16px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+.engine{
+    color:rgba(0, 0, 0, 0.8);
+    font-size: 35px;
+    
+}
