@@ -8,9 +8,8 @@
     max-width: 1140px;
     width: 90%;
     margin: auto;
- 
+     font-family: "Poppins", sans-serif;
 }
-
 .gap-32{
     gap:32px;
 }
@@ -27,9 +26,7 @@
 .justify-between {
     justify-content: space-between;
 }
-.justify-around{
-    justify-content: space-around;
-}
+
 .gap-10 {
     gap: 10px;
 }
