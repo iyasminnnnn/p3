@@ -4,13 +4,41 @@
     
 }
 .wh{
-    width: 285px;
+    width: 100%;
     height: 301px;
+    display: block;
 }
 .minibox{
     background-color: #F4F5F7;
     height: 145px;
-    width:285px;
+    width:100%;
+    display: flex;
+    gap: 7px;
+}
+
+.sylpadding{
+    padding: 16px 20px 30px 12px;
+}
+.respirapadding{
+    padding: 16px 45px 30px 16px;
+}
+.grifopadding{
+    padding: 16px 112px 30px 16px;
+}
+.muggopadding{
+    padding: 16px 160px 30px 16px;
+}
+.leviosapadding{
+    padding:16px 131px 30px 16px;
+}
+.gap-8{
+    gap: 8px;
+}
+.lolitopadding{
+    padding: 16px 15px 30px 7px;
+}
+.pottypadding{
+    padding: 16px 101px 30px 16px;
 }
 .name{
     font-size: 24px;
@@ -19,23 +47,27 @@
 .stylish{
     font-size: 16px;
     font-weight: 500;
-    color:#898989
+    color:#898989;
+
 }
 .rp{
     font-size: 20px;
     font-weight: 600;
     color:#3A3A3A;
+    white-space: nowrap;
 }
 .prevrp{
 font-size: 16px;
 font-weight: 400;
 color:#B0B0B0;
+text-decoration: line-through;
+white-space: nowrap;
 }
 .m-32{
     margin-bottom: 32px;
 }
-.m-102{
-    margin: 0px 102px 0px 102px;
+.ml-32{
+    margin-left: -50px;
 }
 .firstdiscount{
     display: flex;
@@ -44,7 +76,7 @@ color:#B0B0B0;
 .absolute{
     position: absolute;
     top:24px;
-    left:213px;
+    left:190px;
 }
 .dsbox{
     width: 48px;
@@ -55,4 +87,72 @@ color:#B0B0B0;
     padding-top: 12px;
     padding-bottom: 12px;
     padding-left: 5px;
+}
+.bghover{
+    width: 100%;
+    height: 446px;
+    background-color:#3a3a3aba;
+    position: absolute;
+    top:0px;
+    left: 0px;
+    z-index:3;
+    padding: 175px 42px 175px 41px;
+    visibility:hidden;
+    
+}
+.box:hover .bghover{
+    visibility: visible;
+    transition:0.7s ;
+   
+}
+.mt-1{
+    margin-top: 4px;
+}
+
+.add{
+    color:#B88E2F;
+    width: 202px;
+    height: 48px;
+    background-color: white;
+    padding: 12px 52px 12px 59px;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 24px;
+ margin-left: -13px;
+}
+.icons{
+    color:white;
+   display: flex;
+   justify-content: center;
+   
+}
+.gap-20{
+    gap:20px;
+}
+.shareicon{
+    width: 16px;
+    height: 16px;
+    
+}
+.new{
+    background-color: #2EC1AC;
+}
+.button{
+    width: 245px;
+    height: 48px;
+    color:#B88E2F;
+    border:1px solid #B88E2F;
+    padding:12px 72px 12px 84px;
+    font-weight: 600;
+   white-space: nowrap;
+   margin-top: 32px;
+   margin-left:503px ;
+   margin-right: 488px;
+   margin-bottom: 30px;
+}
+.p-32{
+   padding-right: 32px;
+}
+.p-32l{
+    padding-left: 32px;
 }
